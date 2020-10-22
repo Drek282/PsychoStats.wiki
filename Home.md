@@ -11,6 +11,7 @@ This version of PsychoStats currently supports the following Half-Life and Sourc
 * Firearms
 * Gun Game
 * Half-Life Death Match
+* Half-Life 2 Death Match
 * Natural Selection
 * Team Fortress 2
 * Team Fortress Classic
