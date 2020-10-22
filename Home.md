@@ -10,8 +10,8 @@ This version of PsychoStats currently supports the following Half-Life and Sourc
 * Day of Defeat: Source
 * Firearms
 * Gun Game
-* Half-Life Death Match
 * Half-Life 2 Death Match
+* Half-Life Death Match
 * Natural Selection
 * Team Fortress 2
 * Team Fortress Classic
