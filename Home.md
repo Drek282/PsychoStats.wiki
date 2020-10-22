@@ -4,15 +4,15 @@ PsychoStats parses server logs and generates statistics based on those logs.  Th
 
 This version of PsychoStats currently supports the following Half-Life and Source mods and games as well as Call of Duty 4 and Soldat:
 
-Counter-Strike
-Counter-Strike: Source
-Day of Defeat
-Day of Defeat: Source
-Firearms
-Gun Game
-Half-Life Death Match
-Natural Selection
-Team Fortress 2
-Team Fortress Classic
+* Counter-Strike
+* Counter-Strike: Source
+* Day of Defeat
+* Day of Defeat: Source
+* Firearms
+* Gun Game
+* Half-Life Death Match
+* Natural Selection
+* Team Fortress 2
+* Team Fortress Classic
 
 You can clone it or download a zip of the latest version that is being worked on, or you can download the latest release version.
