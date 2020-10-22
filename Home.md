@@ -1,7 +1,18 @@
 PsychoStats is the defining game stats software of the golden age of PC game modding, between the years of 2000 and 2005.  It was created for the game and it's mods that dominated that golden age, Half-Life and Source, with mods like Counter-Strike, Day of Defeat, Earth's Special Forces, and so many others that there are truly too many to mention.
 
-But like so many of the mods and so much of the third party software that seemed so essential back then, PsychoStats was abandoned by it's creator—who knew that Stormtrooper would grow up, have a career, and more important things to do than try to satisfy the unquenchable thirst of gamers?  When the Great Disaster that was PHP 5.3.0 went mainstream, and earlier PHP versions gradually became obsolete and unsupported, PsychoStats stopped working.
+PsychoStats parses server logs and generates statistics based on those logs.  Those statistics are stored in a database which is accessed by a web portal that displays those statistics on a web page.  The stats parsing scripts are written in Perl while the web front end is written in PHP.  This version of PsychoStats is working on PHP 7.4.11 and MariaDB 10.3.24.
 
-Earlier this year I decided to revive the Clan that I myself had abandoned in 2008, and we discovered that those old games we used to play the heck out of were still fun, and guess what, wouldn't stats be fun?  So I downloaded the latest version of PsychoStats that I could find, and decided to try and fix it, and maybe I'd learn some PHP and Perl along the way, and maybe I might have some fun in the process.  There's nothing an old nerd loves more than a good puzzle, and that's exactly what happened.
+This version of PsychoStats currently supports the following Half-Life and Source mods and games as well as Call of Duty 4 and Soldat:
 
-So here we are several months later, and this version of PsychoStats is working on PHP 7.4.11 and MariaDB 10.3.24.  You can clone it or download a zip of the code that should run.  I have released the first packaged "official" version, although without Stormtrooper's blessing, it won't be officially official, but it will be as "official" as I can make it.  Feel free to submit issues, or even contribute to the code.  I have no plans to do anything concrete with this wiki at this time, but who knows?
+Counter-Strike
+Counter-Strike: Source
+Day of Defeat
+Day of Defeat: Source
+Firearms
+Gun Game
+Half-Life Death Match
+Natural Selection
+Team Fortress 2
+Team Fortress Classic
+
+You can clone it or download a zip of the latest version that is being worked on, or you can download the latest release version.
