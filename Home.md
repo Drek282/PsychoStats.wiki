@@ -19,4 +19,4 @@ This version of PsychoStats currently supports the following Half-Life and Sourc
 * Team Fortress 2
 * Team Fortress Classic
 
-You can clone it or download a zip of the latest version that is being worked on, or you can download the latest release version.
+You can clone it or download a zip of the latest version that is being worked on.
