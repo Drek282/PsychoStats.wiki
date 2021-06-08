@@ -6,19 +6,30 @@ All of the versions on this repository should be considered beta software as at 
 
 There was one serious security vulnerability that I am aware of, and that has been fixed.  Most of the "fixes" were already present in the code, as Stormtrooper was aware of some of the changes to PHP that had, at that time, recently been made, or had been announced. Very little had to actually be rewritten, and where rewriting was required the changes were pretty minor. There were a few minor changes with regard to mysqli syntax. As far as I am aware all the obsolete and deprecated code has been fixed.
 
-This version of PsychoStats currently supports the following Half-Life and Source mods and games as well as Soldat:
+This version of PsychoStats currently supports the following games:
 
-* The Battle Grounds III
-* Counter-Strike
-* Counter-Strike: Source
-* Day of Defeat
-* Day of Defeat: Source
-* Firearms 3.0
-* Gun Game
-* Half-Life 2 Death Match
-* Half-Life Death Match
-* Natural Selection
-* Team Fortress 2
-* Team Fortress Classic
+***We are always looking for server logs to allow for testing and improved game support.***
+
+* [The Battle Grounds III](https://github.com/Drek282/ps_bg3 "The Battle Grounds III")
+* [Counter-Strike](https://github.com/Drek282/ps_cstrike "Counter-Strike")
+* [Counter-Strike: Source](https://github.com/Drek282/ps_cstrikes "Counter-Strike: Source")
+* [Day of Defeat](https://github.com/Drek282/ps_dod "Day of Defeat")
+* [Day of Defeat: Source](https://github.com/Drek282/ps_dods "Day of Defeat: Source")
+* [Firearms 3.0](https://github.com/Drek282/ps_firearms "Firearms 3.0")
+* [Half-Life 2 Death Match](https://github.com/Drek282/ps_hl2dm "Half-Life 2 Death Match")
+* [Half-Life Death Match](https://github.com/Drek282/ps_hldm "Half-Life Death Match")
+* [Natural Selection](https://github.com/Drek282/ps_natural "Natural Selection")
+* [Team Fortress 2](https://github.com/Drek282/ps_tf2 "Team Fortress 2")
+* [Team Fortress Classic](https://github.com/Drek282/ps_tfc "Team Fortress Classic")
+
+
+There are also modules available for the following games, but they are untested, not officially supported, and are likely not functional:
+
+***If you wish to improve support for these games and have them added back to the officially supported list, we will require server logs.***
+
+* [Call of Duty 4](https://github.com/Drek282/ps_cod4 "Call of Duty 4")
+* [Call of Duty 4X](https://github.com/Drek282/ps_cod4x "Call of Duty 4X")
+* [Gun Game](https://github.com/Drek282/ps_gungame "Gun Game")
+* [Soldat](https://github.com/Drek282/ps_soldat "Soldat")
 
 You can clone it or download a zip of the latest version that is being worked on.
