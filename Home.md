@@ -6,8 +6,7 @@ All of the versions on this repository should be considered beta software as at 
 
 There was one serious security vulnerability that I am aware of, and that has been fixed.  Most of the "fixes" were already present in the code, as Stormtrooper was aware of some of the changes to PHP that had, at that time, recently been made, or had been announced. Very little had to actually be rewritten, and where rewriting was required the changes were pretty minor. There were a few minor changes with regard to mysqli syntax. As far as I am aware all the obsolete and deprecated code has been fixed.
 
-This version of PsychoStats currently supports the following games:
-
+This version of PsychoStats currently supports the following games:  
 ***We are always looking for server logs to allow for testing and improved game support.***
 
 * [The Battle Grounds III](https://github.com/Drek282/ps_bg3 "The Battle Grounds III")
@@ -23,8 +22,7 @@ This version of PsychoStats currently supports the following games:
 * [Team Fortress Classic](https://github.com/Drek282/ps_tfc "Team Fortress Classic")
 
 
-There are also modules available for the following games, but they are untested, not officially supported, and are likely not functional:
-
+There are also modules available for the following games, but they are untested, not officially supported, and are likely not functional:  
 ***If you wish to improve support for these games and have them added back to the officially supported list, we will require server logs.***
 
 * [Call of Duty 4](https://github.com/Drek282/ps_cod4 "Call of Duty 4")
