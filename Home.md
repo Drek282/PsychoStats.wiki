@@ -32,4 +32,4 @@ There are also modules available for the following games, but they are untested,
 * [Gun Game](https://github.com/Drek282/ps_gungame "Gun Game")
 * [Soldat](https://github.com/Drek282/ps_soldat "Soldat")
 
-You can clone it or download a zip of the latest version that is being worked on.
+You can clone the repositories or download zips of the latest versions.
