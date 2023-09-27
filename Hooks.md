@@ -36,7 +36,7 @@ Here you will find all available filter and action hooks available to PsychoStat
 | `page_footer`  | PsychoStats\www\includes\class_CMS.php  | 3.1 |
 | `page_footer_`  | PsychoStats\www\includes\class_CMS.php  | 3.1 |
 | `overall_footer`  | PsychoStats\www\includes\class_CMS.php  | 3.1 |
-| `overall_footer_  | PsychoStats\www\includes\class_CMS.php  | 3.1 |
+| `overall_footer_`  | PsychoStats\www\includes\class_CMS.php  | 3.1 |
 | `filter_left_column_actions`  | ps_cstrike\www\includes\PS\halflife\cstrike.php  |  3.1  |
 
 ***
